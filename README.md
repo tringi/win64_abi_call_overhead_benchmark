@@ -29,6 +29,10 @@ The `std::span`-passing function makes **23 billion** calls per seconds.
 The pointer & length passing code makes **91 billion** calls per seconds.  
 Almost 4 times as many.
 
+## Note on ARM64 ABI
+
+For ARM64 the penalty is mere 4.5% because the ABI spills `std::span` to registers.
+
 ## A proposed solution
 
 Obviously the calling convention for system APIs can't be changed,
